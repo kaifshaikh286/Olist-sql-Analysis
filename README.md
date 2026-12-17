@@ -7,6 +7,7 @@ An end-to-end SQL project on the Brazilian Olist e-commerce dataset: building th
 - **Late deliveries cut review scores in half.** Late orders average **2.27 stars vs 4.29** for on-time orders, and the score keeps falling the later the order arrives.
 - **Revenue depends on a small group of sellers.** The top 10% of sellers generate **67%** of revenue; the bottom 50% generate about 3%.
 - **A 93% on-time rate is partly the result of padded estimates.** Average delivery takes 12.5 days, but customers are quoted 24.4 days.
+- **📊 [Executive summary slide](Olist_Executive_Summary.pdf)
 
 ---
 
